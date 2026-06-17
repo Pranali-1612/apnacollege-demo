@@ -1,2 +1,3 @@
 # apnacollege-demo
-This is my first demo repo.
+This is my first git repo.
+Author-Pranali
